@@ -6,8 +6,10 @@
 
 ### Currently working on
 
-- **[Eragon](https://github.com/KalebSabo/thermal-robot-eragon)**
-    -  Compact ~30 cm bipedal robot: FreeCAD → PCB/firmware → ROS2 / Micro-ROS on ESP32
+- **[Project ALICE](https://github.com/KalebSabo/project-alice)**
+  - **Adaptive Local Inference and Cyber-physical Experts** — a local-first, security-conscious AI/SI network architecture connecting edge devices, local compute, and optional cloud services.
+- **[Project Eragon](https://github.com/KalebSabo/thermal-robot-eragon)**
+  - Compact ~30 cm bipedal robot: FreeCAD → PCB/firmware → ROS2 / Micro-ROS on ESP32.
 
 ---
 
@@ -15,37 +17,9 @@
 
 | Project | What it is |
 | --- | --- |
-| [**Radiative Cooling Simulator**](https://github.com/KalebSabo/radiative-cooling-simulator) | Physics-based thermal protection (TPS) modeling with a live Streamlit demo |
-| [**Project Eragon**](https://github.com/KalebSabo/thermal-robot-eragon) | Mostly 3D-printed biped for servo control, gait, and mech/elec integration |
-| [**Portfolio Website**](https://github.com/KalebSabo/PortfolioWebsite) | Source for [kalebsabo.com](https://kalebsabo.com) — robotics, sims, and prototypes |
-| [**Heat Diffusion Simulator**](https://github.com/KalebSabo/heat-diffusion-simulator) | Heat diffusion modeling with NumPy / Matplotlib and a physical 3D counterpart |
+| [**Project ALICE**](https://github.com/KalebSabo/project-alice) | Local-first cyber-physical home AI/SI architecture ([SzaboMakes](https://szabomakes.com/projects/)) |
+| [**Project Eragon**](https://github.com/KalebSabo/thermal-robot-eragon) | Mostly 3D-printed biped for servo control, gait, and mechanical/electrical integration |
 | [**Voice → VectorDB**](https://github.com/KalebSabo/voice-to-vector-database-pipeline) | Voice-to-embedding pipeline into a vector database |
-
-<details>
-<summary>Project snapshots</summary>
-<br/>
-
-<p align="center">
-  <a href="https://github.com/KalebSabo/radiative-cooling-simulator">
-    <img src="./Images/RadiativeCooling.png" alt="Radiative Cooling Simulator preview" width="280" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/KalebSabo/thermal-robot-eragon">
-    <img src="./Images/LeftLegMk1.jpg" alt="Project Eragon left leg Mk1" width="280" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/KalebSabo/PortfolioWebsite">
-    <img src="./Images/Portfolio.png" alt="Portfolio website screenshot" width="280" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/KalebSabo/heat-diffusion-simulator">
-    <img src="./Images/HeatDiffusionSimPic.png" alt="Heat diffusion simulation preview" width="280" />
-  </a>
-</p>
-
-</details>
 
 ---
 
@@ -56,12 +30,12 @@
 | **Languages** | C++, Python, Bash |
 | **Embedded & robotics** | ESP32, FreeRTOS, ROS2, Micro-ROS |
 | **Engineering & CAD** | FreeCAD, 3D fabrication |
-| **Infrastructure & security** | Linux, Git, CompTIA Security+ |
+| **Infrastructure & security** | Linux, Git, Tailscale, CompTIA Security+ |
 
 ---
 
 ### Connect
 
-- Portfolio: [kalebsabo.com](https://kalebsabo.com)
-- Engineering portfolio: [SzaboMakes.com](https://SzaboMakes.com)
-- LinkedIn: [linkedin.com/in/kalebsabo](https://www.linkedin.com/in/kalebsabo)
+- **Cyber-Physical Lab & Logs:** [szabomakes.com](https://szabomakes.com) ([Projects](https://szabomakes.com/projects/))
+- **Portfolio:** [kalebsabo.com](https://kalebsabo.com)
+- **LinkedIn:** [linkedin.com/in/kalebsabo](https://www.linkedin.com/in/kalebsabo)
