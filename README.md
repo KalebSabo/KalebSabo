@@ -7,7 +7,7 @@
 ### Currently working on
 
 - **[Project ALICE](https://github.com/KalebSabo/project-alice)**
-  - **Adaptive Local Inference and Cyber-physical Experts** — a local-first, security-conscious AI/SI network architecture connecting edge devices, local compute, and optional cloud services.
+  - **Adaptive Local Inference and Command Environment** — a local-first, security-conscious AI/SI network architecture connecting edge devices, local compute, and optional cloud services.
 - **[Project Eragon](https://github.com/KalebSabo/thermal-robot-eragon)**
   - Compact ~30 cm bipedal robot: FreeCAD → PCB/firmware → ROS2 / Micro-ROS on ESP32.
 
